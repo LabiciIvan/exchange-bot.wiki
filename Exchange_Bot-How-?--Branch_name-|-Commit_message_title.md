@@ -1,4 +1,4 @@
-Welcome to the exchange-bot wiki!
+**Welcome to the exchange-bot wiki.**
 
 To see what you have to do, go to **Issues** or to **Projects** tab and to see  board. (in **Projects** tab, select exchange-api ).
 ***
